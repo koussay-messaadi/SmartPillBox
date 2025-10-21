@@ -1,0 +1,4 @@
+# Default ProGuard rules for Android
+-dontusemixedcaseclassnames
+-dontskipnonpubliclibraryclasses
+-verbose

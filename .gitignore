@@ -1,0 +1,25 @@
+# --- Gradle / Android ---
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# --- Signing / secrets ---
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+.env
+
+# --- IDE / OS ---
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

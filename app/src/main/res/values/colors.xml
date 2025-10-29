@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="primary">#7C4DFF</color>
+    <color name="primary_dark">#5C35CC</color>
+    <color name="primary_light">#9E7BFF</color>
+    <color name="secondary">#00BCD4</color>
+    <color name="accent_coral">#FF6B6B</color>
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_orange">#FF9800</color>
+    <color name="accent_amber">#FFC107</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_dark">#0D0D1A</color>
+    <color name="bg_surface">#1A1A2E</color>
+    <color name="bg_card">#252540</color>
+    <color name="bg_card_elevated">#2E2E50</color>
+    <color name="bg_chip">#3A3A5C</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0C8</color>
+    <color name="text_hint">#6B6B88</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="status_taken">#4CAF50</color>
+    <color name="status_missed">#FF6B6B</color>
+    <color name="status_pending">#FFC107</color>
+    <color name="status_empty">#6B6B88</color>
+    <color name="status_filled">#7C4DFF</color>
+
+    <!-- Day Colors (for compartments) -->
+    <color name="day_monday">#7C4DFF</color>
+    <color name="day_tuesday">#00BCD4</color>
+    <color name="day_wednesday">#4CAF50</color>
+    <color name="day_thursday">#FF9800</color>
+    <color name="day_friday">#E91E63</color>
+    <color name="day_saturday">#FF6B6B</color>
+    <color name="day_sunday">#9C27B0</color>
+
+    <!-- Dividers -->
+    <color name="divider">#2E2E50</color>
+    <color name="ripple">#33FFFFFF</color>
+
+    <!-- Notification -->
+    <color name="notification_color">#7C4DFF</color>
+
+    <!-- Chart -->
+    <color name="chart_bar">#7C4DFF</color>
+    <color name="chart_bar_missed">#FF6B6B</color>
+    <color name="chart_grid">#2E2E50</color>
+</resources>

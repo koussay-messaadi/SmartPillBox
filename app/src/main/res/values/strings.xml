@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">SmartPillBox</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_pillbox">Pill Box</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Days -->
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    <string name="sunday">Sunday</string>
+    <string name="mon">MON</string>
+    <string name="tue">TUE</string>
+    <string name="wed">WED</string>
+    <string name="thu">THU</string>
+    <string name="fri">FRI</string>
+    <string name="sat">SAT</string>
+    <string name="sun">SUN</string>
+
+    <!-- Home Screen -->
+    <string name="good_morning">Good Morning</string>
+    <string name="good_afternoon">Good Afternoon</string>
+    <string name="good_evening">Good Evening</string>
+    <string name="today_schedule">Today\'s Schedule</string>
+    <string name="no_medications_today">No medications scheduled for today</string>
+    <string name="streak_label">Day Streak</string>
+    <string name="taken_today">Taken Today</string>
+    <string name="missed_today">Missed Today</string>
+    <string name="pending_today">Pending</string>
+
+    <!-- Pill Box Screen -->
+    <string name="pill_box_title">Pill Box</string>
+    <string name="compartment_empty">Empty</string>
+    <string name="compartment_filled">Filled</string>
+    <string name="compartment_taken">Taken</string>
+    <string name="pills_count">%d pill(s)</string>
+    <string name="hardware_simulator">Hardware Simulator</string>
+    <string name="place_pill">Place Pill</string>
+    <string name="remove_pill">Remove Pill</string>
+    <string name="scan_pill">Scan Pill</string>
+    <string name="sensor_connected">Sensor: Connected</string>
+    <string name="camera_ready">Camera: Ready</string>
+    <string name="pill_count_label">Pill Count</string>
+    <string name="select_day">Select a day compartment first</string>
+
+    <!-- Scan Simulation -->
+    <string name="scanning">Scanning…</string>
+    <string name="analyzing_ai">Analyzing with AI…</string>
+    <string name="pill_detected">Pill Detected!</string>
+    <string name="confidence_label">Confidence: %d%%</string>
+    <string name="confirm_detection">Add to Compartment</string>
+    <string name="scan_again">Scan Again</string>
+
+    <!-- Medication -->
+    <string name="add_medication">Add Medication</string>
+    <string name="edit_medication">Edit Medication</string>
+    <string name="medication_name">Medication Name</string>
+    <string name="generic_name">Generic Name</string>
+    <string name="dosage">Dosage</string>
+    <string name="category">Category</string>
+    <string name="schedule_times">Schedule Times</string>
+    <string name="add_time">+ Add Time</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="pills_per_dose">Pills per dose</string>
+
+    <!-- Pill Info -->
+    <string name="pill_info_title">Medication Info</string>
+    <string name="side_effects">Side Effects</string>
+    <string name="food_note">Food Note</string>
+    <string name="interactions_warning">Drug Interaction Warning</string>
+    <string name="no_interactions">No known interactions</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_alarms">Medication Alarms</string>
+    <string name="notif_channel_alerts">Smart Alerts</string>
+    <string name="notif_take_title">Time to take your medication!</string>
+    <string name="notif_take_body">Take %1$s — %2$d pill(s)</string>
+    <string name="notif_missed_title">⚠️ Missed Dose Reminder</string>
+    <string name="notif_missed_body">You haven\'t taken your %s yet. Please take it now.</string>
+    <string name="notif_refill_title">💊 Refill Alert</string>
+    <string name="notif_refill_body">%1$s compartment is running low — only %2$d pill(s) left.</string>
+    <string name="action_taken">✅ Taken</string>
+    <string name="action_snooze">⏰ Snooze</string>
+
+    <!-- Report -->
+    <string name="weekly_report">Weekly Report</string>
+    <string name="adherence_rate">Adherence Rate</string>
+    <string name="this_week">This Week</string>
+    <string name="doses_taken">Doses Taken</string>
+    <string name="doses_missed">Doses Missed</string>
+    <string name="perfect_week">🎉 Perfect Week!</string>
+    <string name="keep_it_up">Keep it up!</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="voice_alerts">Voice Alerts (TTS)</string>
+    <string name="voice_alerts_desc">Read medication name aloud at alarm time</string>
+    <string name="escalation_delay">Escalation Delay</string>
+    <string name="escalation_delay_desc">Minutes before 2nd reminder fires</string>
+    <string name="reset_data">Reset All Data</string>
+    <string name="reset_data_desc">Clear all medications and logs</string>
+    <string name="reset_confirm">Are you sure? This cannot be undone.</string>
+    <string name="version">Version 1.0</string>
+
+    <!-- Errors / Misc -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="interaction_detected">⚠️ Drug Interaction Detected</string>
+    <string name="refill_warning">Running low on pills!</string>
+</resources>

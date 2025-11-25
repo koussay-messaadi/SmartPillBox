@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.pillbox.smart.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/pillBoxFragment"
+        android:name="com.pillbox.smart.ui.pillbox.PillBoxFragment"
+        android:label="Pill Box"
+        tools:layout="@layout/fragment_pill_box">
+        <action
+            android:id="@+id/action_pillBox_to_addMedication"
+            app:destination="@id/addMedicationFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/slide_out_down" />
+        <action
+            android:id="@+id/action_pillBox_to_medicationDetail"
+            app:destination="@id/medicationDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_pillBox_to_scan"
+            app:destination="@id/scanFragment"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addMedicationFragment"
+        android:name="com.pillbox.smart.ui.medication.AddMedicationFragment"
+        android:label="Add Medication"
+        tools:layout="@layout/fragment_add_medication" />
+
+    <fragment
+        android:id="@+id/medicationDetailFragment"
+        android:name="com.pillbox.smart.ui.medication.MedicationDetailFragment"
+        android:label="Medication Detail"
+        tools:layout="@layout/fragment_medication_detail">
+        <action
+            android:id="@+id/action_medicationDetail_to_addMedication"
+            app:destination="@id/addMedicationFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/scanFragment"
+        android:name="com.pillbox.smart.ui.scan.ScanFragment"
+        android:label="Scan Pill"
+        tools:layout="@layout/fragment_scan">
+        <action
+            android:id="@+id/action_scan_to_addMedication"
+            app:destination="@id/addMedicationFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reportFragment"
+        android:name="com.pillbox.smart.ui.report.ReportFragment"
+        android:label="Report"
+        tools:layout="@layout/fragment_report" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.pillbox.smart.ui.settings.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>
